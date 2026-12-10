@@ -1,0 +1,14 @@
+# Dependencies & Playwright outputs
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Secrets & local environment config (keep hidden from Git)
+.env
+.env.*
+!.env.example
+
+# Generated local healing reports & fingerprint state
+.data/
